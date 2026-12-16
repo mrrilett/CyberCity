@@ -5,7 +5,7 @@ import customtkinter as ccgui
 
 # list our server address and port number
 # this is where our server will be running
-SERVER = "http://10.135.3.160:5550"
+SERVER = "http://<replace this with your server IP>:5550"
 
 # create the GUI
 app = ccgui.CTk()
